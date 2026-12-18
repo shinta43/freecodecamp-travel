@@ -1,1 +1,1 @@
-# freecodecamp-travel output :t https://shinta43.github.io/freecodecamp-travel/
+# freecodecamp-travel output : https://shinta43.github.io/freecodecamp-travel/
